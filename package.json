@@ -1,0 +1,27 @@
+{
+  "name": "edge64",
+  "version": "0.0.1",
+  "description": "Edge/Workers-native base64 <-> image conversion using fetch, with magic-byte MIME sniffing",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "base64",
+    "image",
+    "cloudflare-workers",
+    "edge",
+    "fetch"
+  ],
+  "license": "MIT",
+  "author": "ProFlare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darkflareplays8/edge-64.git"
+  }
+}
