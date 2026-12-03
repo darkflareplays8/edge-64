@@ -33,7 +33,11 @@ const uri = bytesToDataUri(bytes);
 
 ## Status
 
-Early scaffold (0.0.1). Magic-byte sniffing covers PNG, JPEG, GIF, WebP, AVIF. Not yet published — tests and more format coverage still to come.
+Early scaffold (0.0.2). Magic-byte sniffing covers PNG, JPEG, GIF, WebP, AVIF. Not yet published — tests and more format coverage still to come.
+
+## Docs
+
+Full documentation: https://docs.proflare.dev/npm/edge-64/
 
 ## License
 
