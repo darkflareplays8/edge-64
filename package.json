@@ -1,6 +1,6 @@
 {
   "name": "edge64",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Edge/Workers-native base64 <-> image conversion using fetch, with magic-byte MIME sniffing",
   "type": "module",
   "main": "./src/index.js",
