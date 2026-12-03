@@ -31,9 +31,9 @@ const uri = bytesToDataUri(bytes);
 - `base64ToBytes(input)` — accepts a raw base64 string or a full data URI, returns `Uint8Array`.
 - `bytesToDataUri(bytes, mimeHint?)` — builds a data URI, sniffing the MIME type if not provided.
 
-## Status
+## Supported formats
 
-Early scaffold (0.0.2). Magic-byte sniffing covers PNG, JPEG, GIF, WebP, AVIF. Not yet published — tests and more format coverage still to come.
+PNG, JPEG, GIF, WebP, AVIF — detected from magic bytes, not file extensions.
 
 ## Docs
 
